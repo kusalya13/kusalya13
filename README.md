@@ -1,9 +1,8 @@
-# **KUSALYA THATHSARANI**
+# Kusalya Thathsarani
 
-I studied Physical Science at A/L. I'm interested in electrical engineering and automation, especially how controllers respond when a sensor reading changes or goes missing. I use this profile to share my projects, the tests I ran, and what I learned.
+I'm interested in how controllers respond when a sensor reading changes or goes missing. These projects are where I explore that question.
 
-
-## Key Projects
+## Projects
 
 ### [Thermal Monitor V1](https://github.com/kusalya13/thermal-monitor-controller)
 
@@ -11,7 +10,7 @@ I studied Physical Science at A/L. I'm interested in electrical engineering and 
 
 At 44°C my model can be in Warning or Alarm, depending on whether it has already reached 45°C. Testing that difference helped me understand why hysteresis matters. I also checked how the controller reacts when readings stop and how it recovers when they return.
 
-**Result:** All 10 steps in the combined Excel test matched the expected states. The repository includes the workbook and the test notes.
+All 10 steps in the combined Excel test matched the expected states. The repository includes the workbook and test notes.
 
 ### Factory Line Auditor · In progress
 
