@@ -14,32 +14,38 @@ I studied Physical Science at A/L. I use simulations to learn how controllers re
 
 ### Duplex Sump Pump Controller
 
+![Tool — JavaScript](https://img.shields.io/badge/Tool-JavaScript-215dcc?style=flat) ![Focus — Pump failover](https://img.shields.io/badge/Focus-Pump%20failover-7435bd?style=flat) ![Tests — 6 passed](https://img.shields.io/badge/Tests-6%20passed-198754?style=flat)
+
 ![Pump 2 running while the Pump 1 unavailable alarm stays active](duplex-failover.png)
 
-**JavaScript · PLC-style simulation**
+**PLC-style browser simulation.** The standby pump takes over after two missed run-feedback checks. The scan trace shows Pump 2 running while the Pump 1 alarm stays active. Six automated checks cover alternation and faults.
 
-The standby pump takes over after two missed run-feedback checks. The scan trace shows Pump 2 running while the Pump 1 alarm stays active. Six automated checks cover alternation and faults.
+---
 
 ### [Thermal Monitor V1](https://github.com/kusalya13/thermal-monitor-controller)
 
-![Thermal Monitor V1 hysteresis example showing warning at 44 degrees on the way up and alarm at 44 degrees on the way down](thermal-hysteresis.svg)
+![Tool — Excel](https://img.shields.io/badge/Tool-Excel-215dcc?style=flat) ![Focus — Alarm hysteresis](https://img.shields.io/badge/Focus-Alarm%20hysteresis-7435bd?style=flat) ![Checks — 10 matched](https://img.shields.io/badge/Checks-10%20matched-198754?style=flat)
 
-**Excel · Temperature control**
+![Thermal Monitor V1 hysteresis showing Warning at 44°C on the way up and Alarm at 44°C on the way down](thermal-hysteresis.svg)
 
-At 44°C the model can be in Warning or Alarm, depending on whether it already reached 45°C. All 10 steps in the combined test matched the expected states, including loss and recovery of sensor readings. The repository includes the workbook and test notes.
+**Temperature control simulation.** At 44°C the model can be in Warning or Alarm, depending on whether it already reached 45°C. All 10 steps in the combined test matched the expected states, including loss and recovery of sensor readings. The repository includes the workbook and test notes.
+
+---
 
 ### 24 V Sensor Fault Bench
 
+![Tool — JavaScript](https://img.shields.io/badge/Tool-JavaScript-215dcc?style=flat) ![Focus — Fault isolation](https://img.shields.io/badge/Focus-Fault%20isolation-7435bd?style=flat) ![Evidence — 4 simulated cases](https://img.shields.io/badge/Evidence-4%20simulated%20cases-198754?style=flat)
+
 ![Simulated load voltage for healthy, supply-lost, open-return, and high-resistance conditions](sensor-fault-results.svg)
 
-**JavaScript · Circuit simulation**
+**Virtual 24 V circuit.** The healthy case gives 23.92 V across the load. A lost supply and an open return both read close to 0 V across the load. Measuring both terminals relative to ground helps distinguish those two faults.
 
-The healthy case gives 23.92 V across the load. A lost supply and an open return both read close to 0 V across the load. Measuring both terminals relative to ground helps distinguish those two faults.
+---
 
-### Factory Line Auditor · In progress
+### Factory Line Auditor
+
+![Tool — Python](https://img.shields.io/badge/Tool-Python-215dcc?style=flat) ![Focus — Conveyor fault detection](https://img.shields.io/badge/Focus-Conveyor%20fault%20detection-7435bd?style=flat) ![Status — In progress](https://img.shields.io/badge/Status-In%20progress-ac6410?style=flat)
 
 ![Planned comparison of 3-second and 5-second conveyor alarm timeouts](conveyor-test-plan.svg)
 
-**Python · Virtual conveyor fault detection**
-
-The next test will replay the same event log with 3-second and 5-second timeouts to compare false alarms and detection delay.
+**Planned test.** The next test will replay the same event log with 3-second and 5-second timeouts to compare false alarms and detection delay.
