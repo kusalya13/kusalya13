@@ -2,13 +2,7 @@
 
 **Electrical Engineering · Industrial Automation · Control Systems**
 
-I studied Physical Science at A/L. I use simulations to learn how controllers respond when a sensor reading changes, a signal goes missing, or a machine fails to start.
-
-| Focus | What I work on |
-| --- | --- |
-| Industrial automation | Pump sequencing, standby takeover, and alarms |
-| Electrical diagnostics | Virtual 24 V circuits and sensor fault isolation |
-| Control and testing | Hysteresis, fault recovery, and repeatable test cases |
+I studied Physical Science at A/L and I’m interested in industrial automation and electrical troubleshooting. I explore those interests through small simulations, from testing what happens when a pump fails to start to tracing why a sensor loses voltage. Each project includes the result I used to check the model.
 
 ## Engineering portfolio
 
@@ -44,8 +38,10 @@ I studied Physical Science at A/L. I use simulations to learn how controllers re
 
 ### Factory Line Auditor
 
-![Tool — Python](https://img.shields.io/badge/Tool-Python-215dcc?style=flat) ![Focus — Conveyor fault detection](https://img.shields.io/badge/Focus-Conveyor%20fault%20detection-7435bd?style=flat) ![Status — In progress](https://img.shields.io/badge/Status-In%20progress-ac6410?style=flat)
+![Tool — Python](https://img.shields.io/badge/Tool-Python-215dcc?style=flat) ![Focus — Conveyor fault detection](https://img.shields.io/badge/Focus-Conveyor%20fault%20detection-7435bd?style=flat) ![Tests — 5 passed](https://img.shields.io/badge/Tests-5%20passed-198754?style=flat)
 
-![Planned comparison of 3-second and 5-second conveyor alarm timeouts](conveyor-test-plan.svg)
+![Conveyor replay results comparing jams detected, false alarms, and detection delay](factory-line-results.svg)
 
-**Planned test.** The next test will replay the same event log with 3-second and 5-second timeouts to compare false alarms and detection delay.
+**Python event replay.** On the same simulated conveyor log, the 3-second timeout detected both jams but produced two false alarms. The 5-second timeout produced no false alarms and missed the shorter jam. Five automated tests passed.
+
+[View the CSV results](conveyor-results.csv)
