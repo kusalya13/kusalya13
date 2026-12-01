@@ -14,6 +14,8 @@ I studied Physical Science at A/L and I’m interested in industrial automation 
 
 **PLC-style browser simulation.** The standby pump takes over after two missed run-feedback checks. The scan trace shows Pump 2 running while the Pump 1 alarm stays active. Six automated checks cover alternation and faults.
 
+[Failover screenshot](duplex-failover.png) · [Scan-by-scan CSV (private repo)](https://github.com/kusalya13/duplex-sump-pump-controller/blob/main/results.csv) · [Automated checks (private repo)](https://github.com/kusalya13/duplex-sump-pump-controller/blob/main/model.test.cjs)
+
 ---
 
 ### [Thermal Monitor V1](https://github.com/kusalya13/thermal-monitor-controller)
@@ -23,6 +25,8 @@ I studied Physical Science at A/L and I’m interested in industrial automation 
 ![Thermal Monitor V1 hysteresis showing Warning at 44°C on the way up and Alarm at 44°C on the way down](thermal-hysteresis.svg)
 
 **Temperature control simulation.** At 44°C the model can be in Warning or Alarm, depending on whether it already reached 45°C. All 10 steps in the combined test matched the expected states, including loss and recovery of sensor readings. The repository includes the workbook and test notes.
+
+[Hysteresis diagram](thermal-hysteresis.svg) · [Excel workbook and test notes](https://github.com/kusalya13/thermal-monitor-controller)
 
 ---
 
@@ -34,6 +38,8 @@ I studied Physical Science at A/L and I’m interested in industrial automation 
 
 **Virtual 24 V circuit.** The healthy case gives 23.92 V across the load. A lost supply and an open return both read close to 0 V across the load. Measuring both terminals relative to ground helps distinguish those two faults.
 
+[Voltage results chart](sensor-fault-results.svg) · [Scenario readings CSV (private repo)](https://github.com/kusalya13/sensor-fault-bench/blob/main/evidence/results.csv)
+
 ---
 
 ### Factory Line Auditor
@@ -44,4 +50,4 @@ I studied Physical Science at A/L and I’m interested in industrial automation 
 
 **Python event replay.** On the same simulated conveyor log, the 3-second timeout detected both jams but produced two false alarms. The 5-second timeout produced no false alarms and missed the shorter jam. Five automated tests passed.
 
-[View the CSV results](conveyor-results.csv)
+[Timeout comparison chart](factory-line-results.svg) · [Item-by-item CSV results](conveyor-results.csv)
