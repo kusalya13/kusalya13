@@ -1,0 +1,13 @@
+time_s,item,event
+0,A,entry
+2,A,exit
+4,B,entry
+8,B,exit
+10,C,entry
+12,C,stall
+18,C,exit
+20,D,entry
+22,D,stall
+25,D,exit
+28,E,entry
+32,E,exit

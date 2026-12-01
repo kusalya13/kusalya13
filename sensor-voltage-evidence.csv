@@ -1,0 +1,5 @@
+"scenario","supplyV","plusV","minusV","loadV","diagnosis"
+"Healthy","24","23.960133","0.039867","23.920266","Healthy"
+"Supply lost","0","0","0","0","Supply lost"
+"Return open","24","24","23.999971","0.000029","Return open"
+"High feed resistance","24","11.086856","0.018447","11.068409","High feed resistance"
