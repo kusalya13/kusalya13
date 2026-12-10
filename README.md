@@ -51,3 +51,12 @@ I studied Physical Science at A/L and I’m interested in industrial automation 
 **Python event replay.** On the same simulated conveyor log, the 3-second timeout detected both jams but produced two false alarms. The 5-second timeout produced no false alarms and missed the shorter jam. Five automated tests passed.
 
 [Timeout comparison chart](factory-line-results.svg) · [Item-by-item CSV results](conveyor-results.csv) · [Validation report and original data](project-validation.md#factory-line-validation-report) · [Runbook](project-validation.md#factory-line-runbook)
+
+
+---
+
+### [Werkstatt Log](https://github.com/kusalya13/werkstatt-log)
+
+**Workshop maintenance tracker.** A browser app for registering equipment, scheduling inspections, reporting faults and recording repairs. In the demo, reporting a fault adds it to the open-fault count. Closing the repair clears the fault and keeps both events in the service history.
+
+[Source code and demo walkthrough](https://github.com/kusalya13/werkstatt-log#demo-walkthrough)
